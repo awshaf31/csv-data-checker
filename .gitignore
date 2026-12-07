@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+.pytest_cache/
+bad_rows.csv
+.DS_Store
